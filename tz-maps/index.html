@@ -346,8 +346,8 @@
   <div class="topbar-row">
     <span class="brand">СТАРТ ПРОЕКТА <small>ЗНАКОМСТВО С КОМПАНИЕЙ ПЕРЕД ВЕДЕНИЕМ КАРТОЧКИ НА ЯНДЕКС КАРТАХ И 2ГИС</small></span>
     <div class="topbar-progress">
-      <span class="tp-main"><span id="progressCount">0</span> / <span id="progressTotal">38</span> заполнено</span>
-      <span class="tp-req" id="reqBadge">обязательных <span id="reqCount">0</span> / <span id="reqTotal">19</span></span>
+      <span class="tp-main"><span id="progressCount">0</span> / <span id="progressTotal">12</span> заполнено</span>
+      <span class="tp-req" id="reqBadge">обязательных <span id="reqCount">0</span> / <span id="reqTotal">7</span></span>
     </div>
   </div>
   <nav class="section-nav" id="sectionNav" aria-label="Разделы анкеты">
@@ -355,10 +355,9 @@
     <a href="#s2"><i>02</i> Ресурсы</a>
     <a href="#s3"><i>03</i> Дизайн</a>
     <a href="#s4"><i>04</i> Фото</a>
-    <a href="#s5"><i>05</i> Общение и отзывы</a>
-    <a href="#s6"><i>06</i> Темы</a>
-    <a href="#s7"><i>07</i> Прайс-лист</a>
-    <a href="#s8"><i>08</i> Согласование</a>
+    <a href="#s5"><i>05</i> Темы</a>
+    <a href="#s6"><i>06</i> Прайс-лист</a>
+    <a href="#s7"><i>07</i> Согласование</a>
   </nav>
   <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
 </header>
@@ -367,26 +366,11 @@
 
   <section class="hpanel--flow">
     <h1 class="hero-title">Чем лучше мы узнаем вашу компанию, тем сильнее будет результат</h1>
-    <ul class="hero-points">
-      <li>Анкета заполняется один раз, до начала работ.</li>
-      <li>Ваши ответы становятся основой технического задания.</li>
-      <li>Публикации: новостные посты с фотографиями на карточке компании и ответы на отзывы клиентов.</li>
-      <li>Отдельно — прайс-лист и стилистика материалов. Дизайн обложек и оформление сообщества в эту анкету не входят.</li>
-      <li>Точная формулировка не нужна — достаточно сути, остальное уточним при согласовании.</li>
-    </ul>
-    <div class="hero-facts">
-      <div><b>8 разделов</b><span>38 вопросов, 19 из них обязательные</span></div>
-      <div><b>15–20 минут</b><span>ориентировочное время заполнения</span></div>
-      <div><b>Меньше правок</b><span>чем подробнее ответы, тем ближе первая версия к тому, что вы ждёте</span></div>
-    </div>
-    <div class="hnote">
-      <p><b>Состав работ.</b> Новостные публикации (текст и фотографии) и ответы на отзывы клиентов — на карточке компании на Яндекс Картах и 2ГИС, актуализация прайс-листа и сведений о компании.</p>
-      <p><b>Требования площадки.</b> Материалы готовятся с учётом правил Яндекс Карт и 2ГИС. Публикуются только изображения, права на использование которых принадлежат компании либо получены законным образом. Сведения о товарах, услугах, ценах и акциях должны быть достоверными и действующими на дату публикации. Для отдельных сфер деятельности (медицина, финансовые услуги, образование и другие) может потребоваться указание сведений о лицензии, возрастной маркировки или предупредительных надписей — просим отметить это в разделе 08.</p>
-    </div>
+    <p class="block-hint">Ответы станут основой ТЗ. Точные формулировки не нужны — достаточно сути.</p>
   </section>
 
   <section class="hpanel--flow" id="s1">
-    <span class="hflow-tag">Раздел 01 / 08 — компания</span>
+    <span class="hflow-tag">Раздел 01 / 07 — компания</span>
     <h2 class="block-title">Сведения о компании</h2>
     <p class="block-hint">Базовые данные для карточки и текстов публикаций. Раздел подходит для организации любой сферы деятельности и любого масштаба.</p>
 
@@ -401,216 +385,93 @@
     <div class="q req"><label class="qtitle"><span class="qnum">3.</span>Основные услуги или товары с кратким описанием каждой позиции<span class="req-chip">обязательно</span></label>
       <textarea data-req="1" data-q="3. Услуги и товары"></textarea>
     </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">4.</span>Ключевые преимущества компании перед конкурентами<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Что важно донести до аудитории в первую очередь</div>
-      <textarea data-req="1" data-q="4. Преимущества компании"></textarea>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">5.</span>Режим работы</label>
-      <div class="qhint">Точно по каждому дню недели — это прямое поле на карточке Яндекс Карт и 2ГИС</div>
-      <input type="text" data-q="5. Режим работы">
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">6.</span>Контактный телефон для карточки и публикаций</label>
-      <input type="text" data-q="6. Контактный телефон">
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">7.</span>Адрес (адреса) точек обслуживания<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Если у компании несколько точек или филиалов — укажите адрес, режим работы и телефон каждой точки отдельно: на Яндекс Картах и 2ГИС у каждой точки своя карточка</div>
-      <textarea data-req="1" data-q="7. Адрес точек"></textarea>
+    <div class="q"><label class="qtitle"><span class="qnum">4.</span>Контактный телефон для карточки и публикаций</label>
+      <input type="text" data-q="4. Контактный телефон">
     </div>
   </section>
 
   <section class="hpanel--flow" id="s2">
-    <span class="hflow-tag">Раздел 02 / 08 — ресурсы</span>
+    <span class="hflow-tag">Раздел 02 / 07 — ресурсы</span>
     <h2 class="block-title">Карточки и онлайн-ресурсы компании</h2>
-    <p class="block-hint">Действующие ссылки на карточки компании и другие ресурсы.</p>
+    <p class="block-hint">Сайт и другие площадки, где представлена компания.</p>
 
-    <div class="q req"><label class="qtitle"><span class="qnum">8.</span>Ссылка на карточку компании на Яндекс Картах<span class="req-chip">обязательно</span></label>
-      <input type="text" data-req="1" data-q="8. Ссылка на карточку Яндекс Карты">
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">9.</span>Ссылка на карточку компании на 2ГИС</label>
-      <div class="qhint">Если карточка на 2ГИС не ведётся или отсутствует, укажите «нет»</div>
-      <input type="text" data-q="9. Ссылка на карточку 2ГИС">
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">10.</span>Официальный сайт компании</label>
+    <div class="q"><label class="qtitle"><span class="qnum">5.</span>Официальный сайт компании</label>
       <div class="qhint">При отсутствии сайта укажите «нет»</div>
-      <input type="text" data-q="10. Сайт компании">
+      <input type="text" data-q="5. Сайт компании">
     </div>
-    <div class="q"><label class="qtitle"><span class="qnum">11.</span>Иные действующие онлайн-ресурсы компании</label>
+    <div class="q"><label class="qtitle"><span class="qnum">6.</span>Иные действующие онлайн-ресурсы компании</label>
       <div class="qhint">Сообщества в соцсетях, мессенджеры, справочные сервисы</div>
-      <textarea data-q="11. Иные онлайн-ресурсы"></textarea>
+      <textarea data-q="6. Иные онлайн-ресурсы"></textarea>
     </div>
   </section>
 
   <section class="hpanel--flow" id="s3">
-    <span class="hflow-tag">Раздел 03 / 08 — дизайн</span>
+    <span class="hflow-tag">Раздел 03 / 07 — дизайн</span>
     <h2 class="block-title">Фирменный стиль</h2>
     <p class="block-hint">Как должны выглядеть фотографии, инфографика и элементы дизайна в новостных публикациях и на изображении прайс-листа.</p>
 
-    <div class="q req"><label class="qtitle"><span class="qnum">12.</span>Имеется ли логотип в векторном формате<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Принимаются файлы AI, EPS, SVG, PDF либо PNG на прозрачном фоне</div>
-      <div class="choice-row" data-req="1" data-group="12">
-        <button class="choice-btn" type="button">Да, предоставим файл</button>
-        <button class="choice-btn" type="button">Нет, требуется адаптация</button>
-      </div>
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">13.</span>Фирменные цвета<span class="req-chip">обязательно</span></label>
+    <div class="q req"><label class="qtitle"><span class="qnum">7.</span>Фирменные цвета<span class="req-chip">обязательно</span></label>
       <div class="qhint">Коды в формате HEX, при их отсутствии — словесное описание</div>
-      <input type="text" data-req="1" data-q="13. Фирменные цвета">
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">14.</span>Общая стилистика оформления публикаций и прайс-листа<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Задаёt плотность и характер всех визуальных материалов</div>
-      <div class="choice-row" data-req="1" data-group="14">
-        <button class="choice-btn" type="button">Сдержанный минимализм</button>
-        <button class="choice-btn" type="button">Насыщенная инфографика</button>
-        <button class="choice-btn" type="button">Коллаж и фактуры</button>
-        <button class="choice-btn" type="button">На усмотрение исполнителя</button>
-      </div>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">15.</span>Ссылка на файл логотипа</label>
-      <div class="qhint">Облачное хранилище или любой доступный источник. При отсутствии — укажите «нет»</div>
-      <input type="text" data-q="15. Ссылка на логотип">
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">16.</span>Фирменные шрифты, если они утверждены</label>
-      <input type="text" data-q="16. Фирменные шрифты">
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">17.</span>Примеры оформления, которые вам нравятся</label>
-      <div class="qhint">Ссылки на сайты, публикации или изображения с пояснением, что именно привлекает</div>
-      <textarea data-q="17. Референсы оформления"></textarea>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">18.</span>Решения, которых следует избегать</label>
-      <div class="qhint">Цвета, приёмы, стилистика, недопустимые для вашего бренда</div>
-      <textarea data-q="18. Недопустимые решения"></textarea>
+      <input type="text" data-req="1" data-q="7. Фирменные цвета">
     </div>
   </section>
 
   <section class="hpanel--flow" id="s4">
-    <span class="hflow-tag">Раздел 04 / 08 — фотоматериалы</span>
+    <span class="hflow-tag">Раздел 04 / 07 — фотоматериалы</span>
     <h2 class="block-title">Фотоматериалы</h2>
     <p class="block-hint">Источники изображений для публикаций и прайс-листа.</p>
 
-    <div class="q req"><label class="qtitle"><span class="qnum">19.</span>Имеется ли подготовленный архив фотографий компании<span class="req-chip">обязательно</span></label>
+    <div class="q req"><label class="qtitle"><span class="qnum">8.</span>Имеется ли подготовленный архив фотографий компании<span class="req-chip">обязательно</span></label>
       <div class="qhint">Товары, услуги, помещение, коллектив. Укажите ссылку на архив либо «нет»</div>
-      <input type="text" data-req="1" data-q="19. Архив фотографий">
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">20.</span>Кто и с какой периодичностью направляет новые фотографии</label>
-      <div class="qhint">Например: ответственный сотрудник, один раз в неделю</div>
-      <input type="text" data-q="20. Порядок передачи фотографий">
+      <input type="text" data-req="1" data-q="8. Архив фотографий">
     </div>
   </section>
 
   <section class="hpanel--flow" id="s5">
-    <span class="hflow-tag">Раздел 05 / 08 — общение</span>
-    <h2 class="block-title">Стиль общения и ответы на отзывы</h2>
-    <p class="block-hint">Каким должно быть звучание текстов и в каком тоне вести диалог с аудиторией в отзывах.</p>
+    <span class="hflow-tag">Раздел 05 / 07 — темы публикаций</span>
+    <h2 class="block-title">Приоритеты по темам новостей</h2>
+    <p class="block-hint">Какие направления следует освещать в первую очередь, а какие обходить стороной.</p>
 
-    <div class="q req"><label class="qtitle"><span class="qnum">21.</span>Форма обращения к аудитории<span class="req-chip">обязательно</span></label>
-      <div class="choice-row" data-req="1" data-group="21">
-        <button class="choice-btn" type="button">На «ты»</button>
-        <button class="choice-btn" type="button">На «вы»</button>
-      </div>
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">22.</span>Допустим ли неформальный тон и юмор в публикациях либо требуется строго деловой стиль<span class="req-chip">обязательно</span></label>
-      <textarea data-req="1" data-q="22. Тональность публикаций"></textarea>
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">23.</span>В каком стиле и тоне отвечать на отзывы клиентов<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Отдельно опишите тон для положительных и для отрицательных отзывов. Например: благодарить по имени, при негативе предлагать решение и переводить диалог в личные сообщения, никогда не спорить публично</div>
-      <textarea data-req="1" data-q="23. Стиль ответов на отзывы"></textarea>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">24.</span>Как подписывать ответ на отзыв</label>
-      <div class="qhint">От имени компании, конкретного сотрудника или без подписи</div>
-      <input type="text" data-q="24. Подпись в ответах на отзывы">
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">25.</span>Слова и выражения, недопустимые в текстах и ответах на отзывы</label>
-      <textarea data-q="25. Недопустимые формулировки"></textarea>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">26.</span>Примеры компаний или брендов, чей стиль общения и работы с отзывами вам близок</label>
-      <textarea data-q="26. Референсы стиля общения"></textarea>
+    <div class="q req"><label class="qtitle"><span class="qnum">9.</span>Актуальные темы и поводы, которые нужно продвигать в первую очередь<span class="req-chip">обязательно</span></label>
+      <textarea data-req="1" data-q="9. Приоритетные темы"></textarea>
     </div>
   </section>
 
   <section class="hpanel--flow" id="s6">
-    <span class="hflow-tag">Раздел 06 / 08 — темы публикаций</span>
-    <h2 class="block-title">Приоритеты по темам новостей</h2>
-    <p class="block-hint">Какие направления следует освещать в первую очередь, а какие обходить стороной.</p>
+    <span class="hflow-tag">Раздел 06 / 07 — прайс-лист</span>
+    <h2 class="block-title">Прайс-лист</h2>
+    <p class="block-hint">Действующие цены и порядок их получения — на изображение прайс-листа эта анкета не рассчитана, только содержание.</p>
 
-    <div class="q req"><label class="qtitle"><span class="qnum">27.</span>Актуальные темы и поводы, которые нужно продвигать в первую очередь<span class="req-chip">обязательно</span></label>
-      <textarea data-req="1" data-q="27. Приоритетные темы"></textarea>
+    <div class="q req"><label class="qtitle"><span class="qnum">10.</span>Действующий прайс-лист<span class="req-chip">обязательно</span></label>
+      <div class="qhint">Впишите позиции текстом, укажите ссылку или перетащите файл прямо в поле. Файлы TXT и CSV подставятся текстом автоматически, остальные — запомнятся списком</div>
+      <div class="dropzone" id="dropzone10">
+        <textarea data-req="1" data-q="10. Прайс-лист" placeholder="Начните печатать или перетащите сюда файл"></textarea>
+        <div class="drop-overlay">Отпустите файл</div>
+      </div>
+      <div class="drop-actions">
+        <label class="file-pick">Выбрать файл<input type="file" id="filePick10" multiple hidden></label>
+        <span class="drop-note">TXT, CSV, XLSX, PDF, изображения · до 15 файлов, каждый до 25 МБ</span>
+      </div>
+      <ul class="file-list" id="fileList10" hidden></ul>
     </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">28.</span>Темы, которых мы не касаемся<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Например: упоминание конкурентов, общественно-политическая повестка, внутренние процессы компании. Если ограничений нет — укажите «нет»</div>
-      <textarea data-req="1" data-q="28. Закрытые темы"></textarea>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">29.</span>Сезонные события и информационные поводы, которые следует учесть</label>
-      <div class="qhint">Профессиональные праздники, сезонный спрос, плановые мероприятия компании</div>
-      <textarea data-q="29. Сезонные поводы"></textarea>
+    <div class="q"><label class="qtitle"><span class="qnum">11.</span>Действующие акции и специальные предложения</label>
+      <div class="qhint">Условия и срок действия. При отсутствии — укажите «нет»</div>
+      <textarea data-q="11. Акции и предложения"></textarea>
     </div>
   </section>
 
   <section class="hpanel--flow" id="s7">
-    <span class="hflow-tag">Раздел 07 / 08 — прайс-лист</span>
-    <h2 class="block-title">Прайс-лист</h2>
-    <p class="block-hint">Действующие цены и порядок их получения — на изображение прайс-листа эта анкета не рассчитана, только содержание.</p>
-
-    <div class="q req"><label class="qtitle"><span class="qnum">30.</span>Действующий прайс-лист<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Впишите позиции текстом, укажите ссылку или перетащите файл прямо в поле. Файлы TXT и CSV подставятся текстом автоматически, остальные — запомнятся списком</div>
-      <div class="dropzone" id="dropzone30">
-        <textarea data-req="1" data-q="30. Прайс-лист" placeholder="Начните печатать или перетащите сюда файл"></textarea>
-        <div class="drop-overlay">Отпустите файл</div>
-      </div>
-      <div class="drop-actions">
-        <label class="file-pick">Выбрать файл<input type="file" id="filePick30" multiple hidden></label>
-        <span class="drop-note">TXT, CSV, XLSX, PDF, изображения · до 15 файлов, каждый до 25 МБ</span>
-      </div>
-      <ul class="file-list" id="fileList30" hidden></ul>
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">31.</span>Откуда и как часто мы будем получать актуальные цены<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Источник и периодичность обновления. Например: сверяем по прайсу на сайте раз в месяц; ответственный сотрудник присылает файл; цены передаёт бухгалтерия по запросу</div>
-      <textarea data-req="1" data-q="31. Источник и периодичность обновления цен"></textarea>
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">32.</span>Формат указания стоимости<span class="req-chip">обязательно</span></label>
-      <div class="qhint">Сведения о ценах должны быть достоверными на дату публикации</div>
-      <div class="choice-row" data-req="1" data-group="32">
-        <button class="choice-btn" type="button">Точные цены</button>
-        <button class="choice-btn" type="button">Формат «от N ₽»</button>
-        <button class="choice-btn" type="button">Без указания цен</button>
-      </div>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">33.</span>Действующие акции и специальные предложения</label>
-      <div class="qhint">Условия и срок действия. При отсутствии — укажите «нет»</div>
-      <textarea data-q="33. Акции и предложения"></textarea>
-    </div>
-  </section>
-
-  <section class="hpanel--flow" id="s8">
-    <span class="hflow-tag">Раздел 08 / 08 — согласование</span>
+    <span class="hflow-tag">Раздел 07 / 07 — согласование</span>
     <h2 class="block-title">Порядок согласования и обратная связь</h2>
     <p class="block-hint">Как будет организовано взаимодействие в ходе работы.</p>
 
-    <div class="q"><label class="qtitle"><span class="qnum">34.</span>Ответственный за согласование материалов</label>
-      <div class="qhint">Имя, должность и рабочий контакт. Личные данные указывать не требуется</div>
-      <input type="text" data-q="34. Ответственный за согласование">
-    </div>
-    <div class="q req"><label class="qtitle"><span class="qnum">35.</span>Удобный мессенджер для создания рабочей группы<span class="req-chip">обязательно</span></label>
-      <div class="qhint">В выбранном мессенджере будет создан общий чат для оперативной связи и согласования материалов</div>
-      <div class="choice-row" data-req="1" data-group="35">
-        <button class="choice-btn" type="button">Telegram</button>
-        <button class="choice-btn" type="button">MAX</button>
-        <button class="choice-btn" type="button">WhatsApp</button>
-      </div>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">36.</span>Порядок согласования материалов</label>
+    <div class="q"><label class="qtitle"><span class="qnum">12.</span>Порядок согласования материалов</label>
       <div class="qhint">Определяет, как часто вы будете подключаться к работе над публикациями и ответами на отзывы</div>
-      <div class="choice-row" data-group="36">
+      <div class="choice-row" data-group="12">
         <button class="choice-btn" type="button">Согласование первых публикаций, далее еженедельный отчёт</button>
         <button class="choice-btn" type="button">Согласование каждой публикации</button>
         <button class="choice-btn" type="button">Согласование каждой публикации и еженедельный отчёт</button>
       </div>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">37.</span>Обязательные юридические сведения и предупредительные надписи</label>
-      <div class="qhint">Например: номер лицензии, возрастная маркировка, указание на наличие противопоказаний, отметка «не является публичной офертой». При отсутствии требований укажите «нет»</div>
-      <textarea data-q="37. Юридические сведения"></textarea>
-    </div>
-    <div class="q"><label class="qtitle"><span class="qnum">38.</span>Иные пожелания и ограничения</label>
-      <textarea data-q="38. Иные пожелания"></textarea>
     </div>
 
     <div class="hsubmit-panel">
@@ -663,9 +524,9 @@
 
   /* ---------- приём файлов в поле прайс-листа ---------- */
   var attachedFiles = [];
-  var dz = document.getElementById('dropzone30');
+  var dz = document.getElementById('dropzone10');
   var dzArea = dz.querySelector('textarea');
-  var dzList = document.getElementById('fileList30');
+  var dzList = document.getElementById('fileList10');
 
   function isTextFile(file){
     return /^text\//.test(file.type) || /\.(txt|csv|tsv|md)$/i.test(file.name);
@@ -724,7 +585,7 @@
     dz.classList.remove('is-over');
     if(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length) handleFiles(e.dataTransfer.files);
   });
-  document.getElementById('filePick30').addEventListener('change', function(e){
+  document.getElementById('filePick10').addEventListener('change', function(e){
     if(e.target.files && e.target.files.length) handleFiles(e.target.files);
     e.target.value = '';
   });
@@ -809,13 +670,13 @@
       var data = {};
       fields.forEach(function(f){ data[f.dataset.q] = f.value; });
       choiceGroups.forEach(function(g){ data['choice:'+g.dataset.group] = g.dataset.selected || ''; });
-      localStorage.setItem('client_brief_maps_draft_v1', JSON.stringify(data));
+      localStorage.setItem('client_brief_maps_draft_v2', JSON.stringify(data));
     }catch(e){}
   }
 
   function loadDraft(){
     try{
-      var raw = localStorage.getItem('client_brief_maps_draft_v1');
+      var raw = localStorage.getItem('client_brief_maps_draft_v2');
       if(!raw) return;
       var data = JSON.parse(raw);
       fields.forEach(function(f){ if(data[f.dataset.q]) f.value = data[f.dataset.q]; });
@@ -884,7 +745,7 @@
     syncConsent();
     var out = document.getElementById('exportOut');
     out.value = ''; out.style.display = 'none';
-    try{ localStorage.removeItem('client_brief_maps_draft_v1'); }catch(e){}
+    try{ localStorage.removeItem('client_brief_maps_draft_v2'); }catch(e){}
     updateProgress();
     document.getElementById('statusMsg').textContent = 'Анкета очищена, сохранённый черновик удалён.';
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1049,7 +910,7 @@
   }
 
   /* ---------- отправка в Google Форму ---------- */
-  var FILE_QUESTION = 30;           // номер вопроса, куда вписываются ссылки на файлы (0 — нет файлов)
+  var FILE_QUESTION = 10;           // номер вопроса, куда вписываются ссылки на файлы (0 — нет файлов)
 
   function setStatus(text, kind){
     statusMsg.textContent = text;
